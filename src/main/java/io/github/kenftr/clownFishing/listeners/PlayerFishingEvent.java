@@ -39,6 +39,8 @@ public class PlayerFishingEvent implements Listener {
                                 color + String.format("%.2f kg", weight)
                 );
                 meta.setLore(lore);
+                itemStack.setItemMeta(meta);
+                item.setItemStack(itemStack);
             }
         }
 

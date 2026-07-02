@@ -1,0 +1,8 @@
+name: ClownFishing
+prefix: [ Pykkit ]
+version: '1.0-SNAPSHOT'
+
+main: io.github.kenftr.clownFishing.ClownFishing
+api-version: '26.1'
+
+authors: [ kenftr ]

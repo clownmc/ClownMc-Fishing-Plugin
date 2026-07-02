@@ -1,0 +1,1 @@
+mv ./build/libs/*.jar ~/Server/test_clownscanner/plugins/
